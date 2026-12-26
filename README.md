@@ -49,6 +49,9 @@ answer based on relevant document excerpts with page references.
 - Semantic retrieval using embeddings
 - Cloud deployment
 - Answer quality evaluation
+Project Demo
 
-## Demo
-A screen-recorded demo will be added here.
+Watch the ResearchPilot AI demo video:
+
+"▶ Watch Project Demo on YouTube" (https://youtu.be/bst2ATOexGM)
+
